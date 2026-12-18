@@ -8,7 +8,8 @@ Testing commit of two files "notes.md" only
 
 
 Order of steps: 
-1. git add [file name]
-2. git commit -m "[text for the history]"
-3. git status
-4. git push 
+1. edit
+2. git status
+3. git add
+4. git commit -m "..."
+5. git push
