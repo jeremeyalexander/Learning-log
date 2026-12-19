@@ -1,4 +1,4 @@
-# Learning-log
+# Learning-log (edited on my Mac)
 
 Day 1: Set up Git and Github, logged in with gh, and cloned this repo.
 
